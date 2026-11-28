@@ -21,7 +21,7 @@
 
 ## 🚀 About Me
 
-- 💻 Software Engineer at **SEED3 Nextgen Capital Private Limited**
+- 💻 Software Engineer at **AirStashed Technologies Pvt. Ltd.**
 - 📊 Interested in Data Engineering, ETL/ELT pipelines, and data analytics.
 - 🐍 Working with Python, SQL, PostgreSQL, and Apache Airflow.
 - ☁️ Exploring AWS, PySpark, and Databricks.
